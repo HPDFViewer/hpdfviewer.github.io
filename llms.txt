@@ -2,7 +2,7 @@
 
 > Android app to read, fill in, sign and share PDFs; free; no account; files stay on the device.
 
-HPDFViewer runs on Android 8.0 or later, on phones and tablets. The interface is in Italian and English. The app is free with no banners; extra features open after two short rewarded ads, chosen by the user, for 30 minutes. "No ads" is a one-time in-app purchase with no subscription that keeps every feature open with no ads. The developer is Angelo Moroni. The app is on Google Play: https://play.google.com/store/apps/details?id=com.hooloovoochimico.hpdfviewer
+HPDFViewer runs on Android 8.0 or later, on phones and tablets. The interface is in Italian and English. The app is free with no banners; extra features open after one short rewarded ad, chosen by the user, for 30 minutes. A short ad appears after the first saved copy of each opened document. "No ads" is a one-time in-app purchase with no subscription that keeps every feature open with no ads. The developer is Angelo Moroni. The app is on Google Play: https://play.google.com/store/apps/details?id=com.hooloovoochimico.hpdfviewer
 
 ## What it does
 
@@ -13,7 +13,7 @@ HPDFViewer runs on Android 8.0 or later, on phones and tablets. The interface is
 - Signature from a photo (extra feature): sign on white paper, photograph it, and the app turns it into a saved signature.
 - Pen: freehand drawing with a finger, two fingers to scroll. Four colors and three thicknesses. The eraser removes a whole stroke with one tap.
 - Scan: photograph paper sheets. Edges are detected automatically, several pages are supported, and the result is a PDF ready to fill in and sign. Free. The app does not ask for camera permission.
-- Pages: add pages at the end from other PDFs, images or scans. Remove pages (extra feature). Reorder pages by dragging them (extra feature).
+- Pages: add pages at the end from other PDFs, images or scans (extra feature). Remove pages (extra feature). Reorder pages by dragging them (extra feature).
 - Share: one tap creates the filled copy and opens the share menu, or save the copy wherever you want. The original file is never modified.
 
 ## Privacy
@@ -47,7 +47,7 @@ Open the PDF with HPDFViewer (also directly from email, WhatsApp, Telegram or Dr
 
 ### Is HPDFViewer free?
 
-Yes, and with no banners. Reading, filling in, signing, scanning and sharing are free and ad-free. Extra features open after two short ads, only when you choose, and stay open for 30 minutes. With "No ads", a one-time purchase with no subscription, everything is always open and you never see an ad.
+Yes, and with no banners. Reading, filling in, signing, scanning and sharing are free. Extra features open after one short ad, only when you choose, and stay open for 30 minutes. A short ad appears after you first save a copy. With "No ads", a one-time purchase with no subscription, everything is always open and you never see an ad.
 
 ### Are my PDFs uploaded online?
 
